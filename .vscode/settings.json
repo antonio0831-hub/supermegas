@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "megas2.sln"
+    "dotnet.defaultSolution": "supermegas.sln"
 }
